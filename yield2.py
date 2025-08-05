@@ -9,4 +9,4 @@ def open_managed_file(filename):
         f.close()
 
 with open_managed_file('notes.txt') as f:
-    f.write('some todo...')
+    f.write('something...')
